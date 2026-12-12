@@ -59,7 +59,7 @@ cat > _site/index.yml << EOF
   path: stash-downloader.zip
   sha256: ${SHA256}
   description: Download images and videos from URLs with automatic metadata extraction and organization
-  url: https://github.com/Codename-11/Stash-Downloader
+  url: https://github.com/snow19172/Stash-Downloader-fork
 EOF
 
 echo "✅ Build complete!"
@@ -68,4 +68,4 @@ echo "📄 Index file: _site/index.yml"
 echo "🔒 SHA256: ${SHA256}"
 echo ""
 echo "To test locally, commit and push to trigger GitHub Pages deployment."
-echo "Then add this URL to Stash: https://codename-11.github.io/Stash-Downloader/index.yml"
+echo "Then add this URL to Stash: https://snow19172.github.io/Stash-Downloader-fork/index.yml"

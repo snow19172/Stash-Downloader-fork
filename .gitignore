@@ -71,3 +71,4 @@ __pycache__/
 *.pyc
 *.code-workspace
 .lh/*
+.specstory/*
